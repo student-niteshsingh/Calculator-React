@@ -1,0 +1,14 @@
+.displayBox {
+  padding: 15px;
+  margin-bottom: 20px;
+  width: 90%;
+  height: 50px;
+  font-size: 28px;
+  text-align: right;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: white;
+  color: black;
+  box-shadow: inset 3px 3px 6px #0a0a0a, inset -3px -3px 6px #1e1e1e;
+}

@@ -1,0 +1,9 @@
+.calculator {
+  border: 1px solid #2c2c2c;
+  width: 280px;
+  border-radius: 12px;
+  margin: 30px auto;
+  padding: 15px;
+  background: linear-gradient(145deg, #1e1e1e, #2d2d2d);
+  box-shadow: 4px 4px 12px #141414, -4px -4px 12px #363636;
+}
